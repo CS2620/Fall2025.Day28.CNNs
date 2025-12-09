@@ -60,7 +60,7 @@ import os
 
 LEARNING_RATE = 0.001
 BATCH_SIZE = 64
-NUMBER_OF_EPOCHS = 10  # More epochs for harder dataset
+NUMBER_OF_EPOCHS = 3
 
 DATA_DIRECTORY = './fashion_mnist_data'
 MODEL_SAVE_DIRECTORY = './saved_models'
